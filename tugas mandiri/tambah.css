@@ -1,0 +1,53 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background: #eaeaea;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h2, h3 {
+    color: #333;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+form {
+    display: inline-block;
+    background: #fff;
+    padding: 15px 20px;
+    border-radius: 5px;
+    margin-top: 15px;
+    box-shadow: 0 2px 6px #ccc;
+}
+
+table {
+    margin: 0 auto;
+}
+
+td {
+    padding: 6px 4px;
+    text-align: center;
+}
+
+input[type="text"] {
+    padding: 5px 8px;
+    border: 1px solid #bbb;
+    border-radius: 3px;
+    font-size: 14px;
+    width: 140px;
+}
+
+input[type="submit"] {
+    padding: 6px 16px;
+    background: #666;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    margin-top: 8px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background: #444;
+}
